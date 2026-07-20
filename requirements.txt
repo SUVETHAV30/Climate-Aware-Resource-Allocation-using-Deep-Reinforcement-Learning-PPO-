@@ -1,0 +1,12 @@
+torch
+gymnasium
+stable-baselines3
+numpy
+pandas
+matplotlib
+tqdm
+streamlit
+plotly
+transformers
+accelerate
+bitsandbytes
